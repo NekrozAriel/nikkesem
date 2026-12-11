@@ -1,0 +1,2723 @@
+{
+  "format": "nikkesem-characters",
+  "version": 1,
+  "characters": [
+    {
+      "name": "拉毗",
+      "rarity": "SR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "燃烧",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 10
+    },
+    {
+      "name": "尼恩",
+      "rarity": "SR",
+      "class": "辅助型",
+      "corporation": "极乐净土",
+      "element": "燃烧",
+      "weapon": "霰弹枪",
+      "burst": 1,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 11
+    },
+    {
+      "name": "阿妮斯",
+      "aliases": [
+        "ans",
+        "anisi"
+      ],
+      "rarity": "SR",
+      "class": "防御型",
+      "corporation": "泰特拉",
+      "element": "铁甲",
+      "weapon": "发射器",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 12
+    },
+    {
+      "name": "尼恩：蓝色海洋",
+      "aliases": [
+        "ne"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "水冷",
+      "weapon": "机枪",
+      "burst": 3,
+      "frequency": 4,
+      "limited": "夏日限定",
+      "visible": true,
+      "playable": true,
+      "order": 14
+    },
+    {
+      "name": "阿妮斯：闪耀夏日",
+      "aliases": [
+        "sa",
+        "水阿",
+        "水啊",
+        "ans",
+        "anisi",
+        "shuia"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "电击",
+      "weapon": "霰弹枪",
+      "burst": 3,
+      "frequency": 5,
+      "limited": "夏日限定",
+      "visible": true,
+      "playable": true,
+      "order": 15
+    },
+    {
+      "name": "拉毗：小红帽",
+      "aliases": [
+        "lp",
+        "cp",
+        "cb",
+        "超比",
+        "lapi",
+        "chaopi"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "燃烧",
+      "weapon": "机枪",
+      "burst": 3,
+      "frequency": 5,
+      "overspec": true,
+      "visible": true,
+      "playable": true,
+      "order": 16
+    },
+    {
+      "name": "德尔塔",
+      "rarity": "SR",
+      "class": "防御型",
+      "corporation": "极乐净土",
+      "element": "风压",
+      "weapon": "狙击步枪",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 20
+    },
+    {
+      "name": "西格娜",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "燃烧",
+      "weapon": "冲锋枪",
+      "burst": 2,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 22
+    },
+    {
+      "name": "波莉",
+      "aliases": [
+        "bl",
+        "玻璃",
+        "波利",
+        "boli"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "极乐净土",
+      "element": "水冷",
+      "weapon": "霰弹枪",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 30
+    },
+    {
+      "name": "米兰达",
+      "aliases": [
+        "mld",
+        "milanda"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "极乐净土",
+      "element": "燃烧",
+      "weapon": "冲锋枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 32
+    },
+    {
+      "name": "基里",
+      "aliases": [
+        "jl",
+        "jili"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "极乐净土",
+      "element": "风压",
+      "weapon": "发射器",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 33
+    },
+    {
+      "name": "D",
+      "aliases": [
+        "d"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "风压",
+      "weapon": "冲锋枪",
+      "burst": 3,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 40
+    },
+    {
+      "name": "D：杀手妻子",
+      "aliases": [
+        "d7"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "极乐净土",
+      "element": "燃烧",
+      "weapon": "狙击步枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 43
+    },
+    {
+      "name": "贝洛塔",
+      "rarity": "SR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "电击",
+      "weapon": "发射器",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 60
+    },
+    {
+      "name": "米卡",
+      "aliases": [
+        "mk",
+        "mika"
+      ],
+      "rarity": "SR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "风压",
+      "weapon": "发射器",
+      "burst": 1,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 61
+    },
+    {
+      "name": "米卡：雪地伙伴",
+      "aliases": [
+        "mk",
+        "mika"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "铁甲",
+      "weapon": "冲锋枪",
+      "burst": 1,
+      "frequency": 3,
+      "limited": "冬日限定",
+      "visible": true,
+      "playable": true,
+      "order": 62
+    },
+    {
+      "name": "布丽德",
+      "aliases": [
+        "bld",
+        "bulide"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "水冷",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 70
+    },
+    {
+      "name": "索林",
+      "aliases": [
+        "sl",
+        "suolin"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "铁甲",
+      "weapon": "冲锋枪",
+      "burst": 3,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 71
+    },
+    {
+      "name": "迪塞尔",
+      "aliases": [
+        "dse",
+        "cmt",
+        "草莓糖",
+        "disaier",
+        "caomeitang"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "极乐净土",
+      "element": "风压",
+      "weapon": "机枪",
+      "burst": 2,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 72
+    },
+    {
+      "name": "布丽德：静默轨道",
+      "aliases": [
+        "火布",
+        "hb",
+        "bld",
+        "huobu",
+        "bulide"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "极乐净土",
+      "element": "燃烧",
+      "weapon": "霰弹枪",
+      "burst": 2,
+      "frequency": 5,
+      "limited": "冬日限定",
+      "visible": true,
+      "playable": true,
+      "order": 73
+    },
+    {
+      "name": "索林：霜之旅票",
+      "aliases": [
+        "冬索林",
+        "dsl",
+        "dongsuolin"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "极乐净土",
+      "element": "水冷",
+      "weapon": "霰弹枪",
+      "burst": 1,
+      "frequency": 5,
+      "limited": "冬日限定",
+      "visible": true,
+      "playable": true,
+      "order": 74
+    },
+    {
+      "name": "迪塞尔：冬日甜心",
+      "aliases": [
+        "caomeitang",
+        "火糖",
+        "huotang",
+        "草莓糖",
+        "ht",
+        "cmt"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "燃烧",
+      "weapon": "发射器",
+      "burst": 3,
+      "frequency": 5,
+      "limited": "冬日限定",
+      "visible": true,
+      "playable": true,
+      "order": 75
+    },
+    {
+      "name": "桑迪",
+      "aliases": [
+        "sd",
+        "sangdi"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "米西利斯",
+      "element": "铁甲",
+      "weapon": "发射器",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 80
+    },
+    {
+      "name": "丽塔",
+      "aliases": [
+        "lt",
+        "lita"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "米西利斯",
+      "element": "铁甲",
+      "weapon": "冲锋枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 82
+    },
+    {
+      "name": "艾玛",
+      "aliases": [
+        "am",
+        "aima"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "极乐净土",
+      "element": "燃烧",
+      "weapon": "机枪",
+      "burst": 1,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 90
+    },
+    {
+      "name": "贝斯蒂",
+      "aliases": [
+        "beisidi"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "水冷",
+      "weapon": "发射器",
+      "burst": 3,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 91
+    },
+    {
+      "name": "银华",
+      "aliases": [
+        "yh",
+        "yinhua"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "燃烧",
+      "weapon": "狙击步枪",
+      "burst": 2,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 92
+    },
+    {
+      "name": "艾玛：战术升级",
+      "aliases": [
+        "am",
+        "战术",
+        "aima"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "极乐净土",
+      "element": "燃烧",
+      "weapon": "机枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 93
+    },
+    {
+      "name": "贝斯蒂：战术升级",
+      "aliases": [
+        "zb",
+        "bsd",
+        "战贝",
+        "zhanbei",
+        "战术",
+        "beisidi"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "燃烧",
+      "weapon": "发射器",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 94
+    },
+    {
+      "name": "银华：战术升级",
+      "aliases": [
+        "yh",
+        "战术",
+        "yinhua"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "燃烧",
+      "weapon": "狙击步枪",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 95
+    },
+    {
+      "name": "拉普拉斯",
+      "aliases": [
+        "lpls",
+        "lapulasi"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "铁甲",
+      "weapon": "发射器",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 100
+    },
+    {
+      "name": "德雷克",
+      "aliases": [
+        "dlk",
+        "dz",
+        "德子",
+        "deleike"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "燃烧",
+      "weapon": "霰弹枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 101
+    },
+    {
+      "name": "麦斯威尔",
+      "aliases": [
+        "mswe",
+        "lm",
+        "老麦",
+        "maisiweier",
+        "laomai"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "铁甲",
+      "weapon": "狙击步枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 102
+    },
+    {
+      "name": "克拉乌",
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "米西利斯",
+      "element": "燃烧",
+      "weapon": "冲锋枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 110
+    },
+    {
+      "name": "豺狼",
+      "aliases": [
+        "cl",
+        "chailang"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "米西利斯",
+      "element": "铁甲",
+      "weapon": "发射器",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 111
+    },
+    {
+      "name": "毒蛇",
+      "aliases": [
+        "ds",
+        "dushe"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "霰弹枪",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 112
+    },
+    {
+      "name": "N102",
+      "rarity": "SR",
+      "class": "辅助型",
+      "corporation": "米西利斯",
+      "element": "水冷",
+      "weapon": "发射器",
+      "burst": 1,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 120
+    },
+    {
+      "name": "安妮：奇迹仙女",
+      "aliases": [
+        "an",
+        "anni",
+        "圣安"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "米西利斯",
+      "element": "风压",
+      "weapon": "发射器",
+      "burst": 2,
+      "frequency": 5,
+      "limited": "冬日限定",
+      "visible": true,
+      "playable": true,
+      "order": 121
+    },
+    {
+      "name": "梅里",
+      "aliases": [
+        "ml",
+        "meili"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "霰弹枪",
+      "burst": 1,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 130
+    },
+    {
+      "name": "佩珀",
+      "aliases": [
+        "pp",
+        "peipo"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "米西利斯",
+      "element": "风压",
+      "weapon": "霰弹枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 131
+    },
+    {
+      "name": "梅里：海湾女神",
+      "aliases": [
+        "ml",
+        "meili"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "狙击步枪",
+      "burst": 1,
+      "frequency": 2,
+      "limited": "夏日限定",
+      "visible": true,
+      "playable": true,
+      "order": 132
+    },
+    {
+      "name": "舒格",
+      "aliases": [
+        "sg",
+        "shuge"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "铁甲",
+      "weapon": "霰弹枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 140
+    },
+    {
+      "name": "米尔克",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "狙击步枪",
+      "burst": 1,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 141
+    },
+    {
+      "name": "普琳玛",
+      "aliases": [
+        "plm"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "铁甲",
+      "weapon": "狙击步枪",
+      "burst": 1,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 142
+    },
+    {
+      "name": "米尔克：花漾兔女郎",
+      "aliases": [
+        "mek",
+        "mierke"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "铁甲",
+      "weapon": "狙击步枪",
+      "burst": 3,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 143
+    },
+    {
+      "name": "尤莉亚",
+      "aliases": [
+        "yly",
+        "youliya"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "铁甲",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 150
+    },
+    {
+      "name": "尤妮",
+      "aliases": [
+        "yn",
+        "youni"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "米西利斯",
+      "element": "燃烧",
+      "weapon": "发射器",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 160
+    },
+    {
+      "name": "米哈拉",
+      "rarity": "SR",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "水冷",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 161
+    },
+    {
+      "name": "米哈拉：羁绊锁链",
+      "aliases": [
+        "超米",
+        "cm",
+        "mhl",
+        "mihala"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "燃烧",
+      "weapon": "机枪",
+      "burst": 3,
+      "frequency": 5,
+      "overspec": true,
+      "visible": true,
+      "playable": true,
+      "order": 162
+    },
+    {
+      "name": "普丽瓦蒂",
+      "aliases": [
+        "plwd",
+        "cy",
+        "初音",
+        "chuyin",
+        "puliwadi"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "水冷",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 170
+    },
+    {
+      "name": "尤尔夏",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "燃烧",
+      "weapon": "狙击步枪",
+      "burst": 3,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 171
+    },
+    {
+      "name": "艾德米",
+      "aliases": [
+        "adm",
+        "aidemi"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "米西利斯",
+      "element": "风压",
+      "weapon": "狙击步枪",
+      "burst": 2,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 172
+    },
+    {
+      "name": "吉萝婷",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "电击",
+      "weapon": "机枪",
+      "burst": 3,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 180
+    },
+    {
+      "name": "梅登",
+      "aliases": [
+        "md",
+        "meideng"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "电击",
+      "weapon": "霰弹枪",
+      "burst": 3,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 181
+    },
+    {
+      "name": "吉萝婷：寒冬杀手",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "水冷",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 3,
+      "limited": "冬日限定",
+      "visible": true,
+      "playable": true,
+      "order": 182
+    },
+    {
+      "name": "梅登：冰玫瑰",
+      "aliases": [
+        "bmd",
+        "冰梅登",
+        "md",
+        "bingmeideng"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "极乐净土",
+      "element": "电击",
+      "weapon": "发射器",
+      "burst": 3,
+      "frequency": 5,
+      "limited": "冬日限定",
+      "visible": true,
+      "playable": true,
+      "order": 183
+    },
+    {
+      "name": "鲁德米拉",
+      "aliases": [
+        "ldml",
+        "ludemila"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "冲锋枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 190
+    },
+    {
+      "name": "爱丽丝",
+      "aliases": [
+        "als",
+        "ailisi"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "燃烧",
+      "weapon": "狙击步枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 191
+    },
+    {
+      "name": "托比",
+      "aliases": [
+        "tb",
+        "tuobi"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "米西利斯",
+      "element": "水冷",
+      "weapon": "步枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 192
+    },
+    {
+      "name": "尼夫",
+      "rarity": "SR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "霰弹枪",
+      "burst": 3,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 193
+    },
+    {
+      "name": "鲁德米拉：冬日之主",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "机枪",
+      "burst": 3,
+      "frequency": 5,
+      "limited": "冬日限定",
+      "visible": true,
+      "playable": true,
+      "order": 194
+    },
+    {
+      "name": "爱丽丝：仙境兔女郎",
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "冲锋枪",
+      "burst": 1,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 195
+    },
+    {
+      "name": "露菲",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "铁甲",
+      "weapon": "步枪",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 200
+    },
+    {
+      "name": "杨",
+      "aliases": [
+        "y",
+        "yang"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "燃烧",
+      "weapon": "发射器",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 201
+    },
+    {
+      "name": "朵拉",
+      "aliases": [
+        "dl",
+        "duola"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "风压",
+      "weapon": "狙击步枪",
+      "burst": 2,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 202
+    },
+    {
+      "name": "露菲：冬日购物狂",
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "泰特拉",
+      "element": "电击",
+      "weapon": "步枪",
+      "burst": 1,
+      "frequency": 2,
+      "limited": "冬日限定",
+      "visible": true,
+      "playable": true,
+      "order": 203
+    },
+    {
+      "name": "艾可希雅",
+      "aliases": [
+        "akxy",
+        "黑客",
+        "hk",
+        "aikexiya"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "电击",
+      "weapon": "狙击步枪",
+      "burst": 1,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 210
+    },
+    {
+      "name": "诺薇儿",
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "泰特拉",
+      "element": "铁甲",
+      "weapon": "冲锋枪",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 212
+    },
+    {
+      "name": "白雪公主",
+      "aliases": [
+        "bxgz",
+        "baixuegongzhu"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "朝圣者",
+      "element": "铁甲",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 220
+    },
+    {
+      "name": "长发公主",
+      "aliases": [
+        "cfgz",
+        "cf",
+        "changfagongzhu"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "朝圣者",
+      "element": "铁甲",
+      "weapon": "发射器",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 221
+    },
+    {
+      "name": "红莲",
+      "aliases": [
+        "hl",
+        "honglian"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "朝圣者",
+      "element": "电击",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 222
+    },
+    {
+      "name": "娜由塔",
+      "aliases": [
+        "nyt",
+        "nayouta"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "朝圣者",
+      "element": "风压",
+      "weapon": "冲锋枪",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 223
+    },
+    {
+      "name": "白雪公主：纯真年代",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "朝圣者",
+      "element": "铁甲",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 224
+    },
+    {
+      "name": "红莲：暗影",
+      "aliases": [
+        "hl",
+        "黑莲",
+        "暗莲",
+        "heilian",
+        "anlian"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "朝圣者",
+      "element": "风压",
+      "weapon": "发射器",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 225
+    },
+    {
+      "name": "长发公主：纯洁恩典",
+      "aliases": [
+        "cfgz",
+        "cf"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "朝圣者",
+      "element": "铁甲",
+      "weapon": "狙击步枪",
+      "burst": 1,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 226
+    },
+    {
+      "name": "哈兰",
+      "aliases": [
+        "hl",
+        "halan"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "朝圣者",
+      "element": "电击",
+      "weapon": "狙击步枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 230
+    },
+    {
+      "name": "伊莎贝尔",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "朝圣者",
+      "element": "电击",
+      "weapon": "霰弹枪",
+      "burst": 3,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 231
+    },
+    {
+      "name": "诺雅",
+      "aliases": [
+        "ny",
+        "诺亚",
+        "nuoya"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "朝圣者",
+      "element": "风压",
+      "weapon": "发射器",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 232
+    },
+    {
+      "name": "桃乐丝",
+      "aliases": [
+        "doro",
+        "tls",
+        "taolesi"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "朝圣者",
+      "element": "水冷",
+      "weapon": "步枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 233
+    },
+    {
+      "name": "桃乐丝：机缘巧遇",
+      "aliases": [
+        "水桃",
+        "doro",
+        "tls",
+        "st",
+        "shuitao",
+        "taolesi"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "朝圣者",
+      "element": "水冷",
+      "weapon": "霰弹枪",
+      "burst": 3,
+      "frequency": 5,
+      "limited": "夏日限定",
+      "visible": true,
+      "playable": true,
+      "order": 234
+    },
+    {
+      "name": "鲁玛妮",
+      "aliases": [
+        "教练",
+        "jl",
+        "lmn",
+        "lumani"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "泰特拉",
+      "element": "燃烧",
+      "weapon": "发射器",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 240
+    },
+    {
+      "name": "艾菲涅尔",
+      "aliases": [
+        "afne"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "风压",
+      "weapon": "冲锋枪",
+      "burst": 3,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 241
+    },
+    {
+      "name": "富克旺",
+      "aliases": [
+        "fkw",
+        "fukewang"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "步枪",
+      "burst": 2,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 242
+    },
+    {
+      "name": "神罚",
+      "aliases": [
+        "sf",
+        "玛丽安",
+        "老玛",
+        "shenfa",
+        "malian"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "朝圣者",
+      "element": "燃烧",
+      "weapon": "机枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 260
+    },
+    {
+      "name": "尼希利斯塔",
+      "aliases": [
+        "火龙",
+        "huolong"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "朝圣者",
+      "element": "燃烧",
+      "weapon": "狙击步枪",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 261
+    },
+    {
+      "name": "莉贝雷利奥",
+      "aliases": [
+        "水母",
+        "lblla",
+        "sm",
+        "shuimu"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "朝圣者",
+      "element": "风压",
+      "weapon": "狙击步枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 262
+    },
+    {
+      "name": "布兰儿",
+      "aliases": [
+        "bulaner",
+        "ble",
+        "bt",
+        "白兔",
+        "baitu"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "泰特拉",
+      "element": "风压",
+      "weapon": "步枪",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 270
+    },
+    {
+      "name": "诺亚尔",
+      "aliases": [
+        "nuoyaer",
+        "nye",
+        "ht",
+        "黑兔",
+        "heitu"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "风压",
+      "weapon": "霰弹枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 271
+    },
+    {
+      "name": "露姬",
+      "aliases": [
+        "lj",
+        "luji"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "电击",
+      "weapon": "狙击步枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 272
+    },
+    {
+      "name": "罗珊娜",
+      "aliases": [
+        "lsn",
+        "luoshanna"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "电击",
+      "weapon": "机枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 280
+    },
+    {
+      "name": "牡丹",
+      "aliases": [
+        "md",
+        "mudan"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "泰特拉",
+      "element": "电击",
+      "weapon": "步枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 281
+    },
+    {
+      "name": "樱花",
+      "aliases": [
+        "yh",
+        "yinghua"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "燃烧",
+      "weapon": "狙击步枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 282
+    },
+    {
+      "name": "罗珊娜：高雅海洋",
+      "aliases": [
+        "lsn"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "风压",
+      "weapon": "步枪",
+      "burst": 2,
+      "frequency": 4,
+      "limited": "夏日限定",
+      "visible": true,
+      "playable": true,
+      "order": 283
+    },
+    {
+      "name": "樱花：夏日绽放",
+      "aliases": [
+        "yh"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "风压",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 4,
+      "limited": "夏日限定",
+      "visible": true,
+      "playable": true,
+      "order": 284
+    },
+    {
+      "name": "玛娜",
+      "aliases": [
+        "mn",
+        "mana"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "风压",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 290
+    },
+    {
+      "name": "艾瑟儿",
+      "rarity": "SR",
+      "class": "防御型",
+      "corporation": "米西利斯",
+      "element": "电击",
+      "weapon": "霰弹枪",
+      "burst": 1,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 291
+    },
+    {
+      "name": "士兵E.G.",
+      "rarity": "R",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "电击",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 1,
+      "visible": true,
+      "playable": true,
+      "order": 300
+    },
+    {
+      "name": "士兵F.A.",
+      "rarity": "R",
+      "class": "防御型",
+      "corporation": "极乐净土",
+      "element": "铁甲",
+      "weapon": "霰弹枪",
+      "burst": 2,
+      "frequency": 1,
+      "visible": true,
+      "playable": true,
+      "order": 301
+    },
+    {
+      "name": "产品08",
+      "rarity": "R",
+      "class": "辅助型",
+      "corporation": "米西利斯",
+      "element": "电击",
+      "weapon": "狙击步枪",
+      "burst": 1,
+      "frequency": 1,
+      "visible": true,
+      "playable": true,
+      "order": 302
+    },
+    {
+      "name": "产品12",
+      "rarity": "R",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "燃烧",
+      "weapon": "机枪",
+      "burst": 3,
+      "frequency": 1,
+      "visible": true,
+      "playable": true,
+      "order": 303
+    },
+    {
+      "name": "iDoll花",
+      "aliases": [
+        "花"
+      ],
+      "rarity": "R",
+      "class": "防御型",
+      "corporation": "泰特拉",
+      "element": "风压",
+      "weapon": "发射器",
+      "burst": 1,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 304
+    },
+    {
+      "name": "iDoll海",
+      "rarity": "R",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "冲锋枪",
+      "burst": 1,
+      "frequency": 1,
+      "visible": true,
+      "playable": true,
+      "order": 305
+    },
+    {
+      "name": "士兵O.W.",
+      "rarity": "R",
+      "class": "辅助型",
+      "corporation": "极乐净土",
+      "element": "燃烧",
+      "weapon": "冲锋枪",
+      "burst": 1,
+      "frequency": 1,
+      "visible": true,
+      "playable": true,
+      "order": 306
+    },
+    {
+      "name": "产品23",
+      "aliases": [
+        "皮娜",
+        "pn"
+      ],
+      "rarity": "R",
+      "class": "辅助型",
+      "corporation": "米西利斯",
+      "element": "风压",
+      "weapon": "霰弹枪",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 307
+    },
+    {
+      "name": "iDoll太阳",
+      "rarity": "R",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "铁甲",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 1,
+      "visible": true,
+      "playable": true,
+      "order": 308
+    },
+    {
+      "name": "爱德",
+      "aliases": [
+        "ad",
+        "aide"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "风压",
+      "weapon": "步枪",
+      "burst": 2,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 310
+    },
+    {
+      "name": "可可",
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "燃烧",
+      "weapon": "狙击步枪",
+      "burst": 1,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 311
+    },
+    {
+      "name": "索达",
+      "aliases": [
+        "sd",
+        "suoda"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "燃烧",
+      "weapon": "机枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 312
+    },
+    {
+      "name": "普丽瓦蒂：不友善的女仆",
+      "aliases": [
+        "plwd",
+        "cy",
+        "女仆初音",
+        "puliwadi"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "电击",
+      "weapon": "霰弹枪",
+      "burst": 3,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 313
+    },
+    {
+      "name": "索达：闪亮兔女郎",
+      "aliases": [
+        "兔索达",
+        "tsd",
+        "tusuoda"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "铁甲",
+      "weapon": "霰弹枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 314
+    },
+    {
+      "name": "爱德：特工兔女郎",
+      "aliases": [
+        "ad",
+        "兔爱德",
+        "tuaide"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "铁甲",
+      "weapon": "狙击步枪",
+      "burst": 2,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 315
+    },
+    {
+      "name": "玛律恰那",
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "极乐净土",
+      "element": "铁甲",
+      "weapon": "霰弹枪",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 321
+    },
+    {
+      "name": "皇冠",
+      "aliases": [
+        "hg",
+        "huangguan"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "朝圣者",
+      "element": "铁甲",
+      "weapon": "机枪",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 330
+    },
+    {
+      "name": "钟鸣",
+      "aliases": [
+        "zhongming"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "朝圣者",
+      "element": "铁甲",
+      "weapon": "冲锋枪",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 331
+    },
+    {
+      "name": "马斯特",
+      "aliases": [
+        "mst",
+        "masite"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "极乐净土",
+      "element": "电击",
+      "weapon": "冲锋枪",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 350
+    },
+    {
+      "name": "安克",
+      "rarity": "SR",
+      "class": "防御型",
+      "corporation": "极乐净土",
+      "element": "风压",
+      "weapon": "发射器",
+      "burst": 1,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 351
+    },
+    {
+      "name": "海伦",
+      "aliases": [
+        "hl",
+        "hailun"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "水冷",
+      "weapon": "狙击步枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 352
+    },
+    {
+      "name": "海伦：海蓝宝石",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "铁甲",
+      "weapon": "步枪",
+      "burst": 2,
+      "frequency": 5,
+      "limited": "夏日限定",
+      "visible": true,
+      "playable": true,
+      "order": 353
+    },
+    {
+      "name": "马斯特：浪漫的女仆",
+      "aliases": [
+        "mst",
+        "masite"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "极乐净土",
+      "element": "水冷",
+      "weapon": "机枪",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 354
+    },
+    {
+      "name": "安克：天真的女仆",
+      "aliases": [
+        "ak",
+        "anke"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "极乐净土",
+      "element": "水冷",
+      "weapon": "发射器",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 355
+    },
+    {
+      "name": "吉洛",
+      "aliases": [
+        "jl",
+        "jiluo"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "米西利斯",
+      "element": "燃烧",
+      "weapon": "机枪",
+      "burst": 3,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 361
+    },
+    {
+      "name": "尼罗",
+      "aliases": [
+        "nl",
+        "猫",
+        "niluo"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "泰特拉",
+      "element": "燃烧",
+      "weapon": "冲锋枪",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 380
+    },
+    {
+      "name": "饼干",
+      "aliases": [
+        "bg",
+        "bingan"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "电击",
+      "weapon": "发射器",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 381
+    },
+    {
+      "name": "莱昂纳",
+      "aliases": [
+        "lan"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "霰弹枪",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 382
+    },
+    {
+      "name": "茨瓦伊",
+      "aliases": [
+        "cwy",
+        "ciwayi"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "极乐净土",
+      "element": "电击",
+      "weapon": "霰弹枪",
+      "burst": 1,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 390
+    },
+    {
+      "name": "爱因",
+      "aliases": [
+        "ay",
+        "aiyin"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "电击",
+      "weapon": "狙击步枪",
+      "burst": 3,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 391
+    },
+    {
+      "name": "莱伊",
+      "aliases": [
+        "laiyi"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "冲锋枪",
+      "burst": 1,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 392
+    },
+    {
+      "name": "吉尔提",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "风压",
+      "weapon": "霰弹枪",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 400
+    },
+    {
+      "name": "森",
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "米西利斯",
+      "element": "电击",
+      "weapon": "步枪",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 401
+    },
+    {
+      "name": "坎西",
+      "aliases": [
+        "kx",
+        "kanxi"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "米西利斯",
+      "element": "电击",
+      "weapon": "冲锋枪",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 402
+    },
+    {
+      "name": "坎西：逃生女王",
+      "aliases": [
+        "水坎西",
+        "skx",
+        "tx",
+        "逃西",
+        "桃西",
+        "sshuikanxi"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "水冷",
+      "weapon": "冲锋枪",
+      "burst": 3,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 403
+    },
+    {
+      "name": "芙罗拉",
+      "aliases": [
+        "fll",
+        "花",
+        "fuluola"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "米西利斯",
+      "element": "电击",
+      "weapon": "机枪",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 411
+    },
+    {
+      "name": "诺伊斯",
+      "aliases": [
+        "nys",
+        "nuoyisi"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "电击",
+      "weapon": "发射器",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 430
+    },
+    {
+      "name": "沃纶姆",
+      "aliases": [
+        "wlm",
+        "wolunmu"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "风压",
+      "weapon": "冲锋枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 431
+    },
+    {
+      "name": "阿莉亚",
+      "aliases": [
+        "aly"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "机枪",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 432
+    },
+    {
+      "name": "娜嘉",
+      "aliases": [
+        "黑jk",
+        "nj",
+        "hjk",
+        "heijk"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "米西利斯",
+      "element": "电击",
+      "weapon": "霰弹枪",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 450
+    },
+    {
+      "name": "蒂亚",
+      "aliases": [
+        "白jk",
+        "dy",
+        "bjk",
+        "baijk"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "米西利斯",
+      "element": "铁甲",
+      "weapon": "发射器",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 451
+    },
+    {
+      "name": "小红帽",
+      "aliases": [
+        "xhm",
+        "xiaohongmao",
+        "maoshen",
+        "ms",
+        "帽神"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "朝圣者",
+      "element": "铁甲",
+      "weapon": "狙击步枪",
+      "burst": 0,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 470
+    },
+    {
+      "name": "伊莱格",
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "米西利斯",
+      "element": "电击",
+      "weapon": "机枪",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 500
+    },
+    {
+      "name": "特罗尼",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "燃烧",
+      "weapon": "狙击步枪",
+      "burst": 3,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 501
+    },
+    {
+      "name": "伊莱格：BOOM与惊吓",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "水冷",
+      "weapon": "机枪",
+      "burst": 3,
+      "frequency": 4,
+      "limited": "夏日限定",
+      "visible": true,
+      "playable": true,
+      "order": 502
+    },
+    {
+      "name": "灰姑娘",
+      "aliases": [
+        "hgn",
+        "huiguniang"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "朝圣者",
+      "element": "电击",
+      "weapon": "发射器",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 511
+    },
+    {
+      "name": "小美人鱼",
+      "aliases": [
+        "xmry",
+        "赛莲",
+        "sl",
+        "赛连",
+        "xiaomeirenyu"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "朝圣者",
+      "element": "风压",
+      "weapon": "冲锋枪",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 513
+    },
+    {
+      "name": "格拉维",
+      "aliases": [
+        "glw",
+        "gelawei"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "朝圣者",
+      "element": "燃烧",
+      "weapon": "步枪",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 514
+    },
+    {
+      "name": "布蕾德",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "狙击步枪",
+      "burst": 3,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 520
+    },
+    {
+      "name": "克劳斯特",
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "水冷",
+      "weapon": "发射器",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 521
+    },
+    {
+      "name": "贝伊",
+      "aliases": [
+        "by",
+        "beiyi"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "泰特拉",
+      "element": "燃烧",
+      "weapon": "发射器",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 550
+    },
+    {
+      "name": "克雷伊",
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "泰特拉",
+      "element": "电击",
+      "weapon": "冲锋枪",
+      "burst": 2,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 551
+    },
+    {
+      "name": "潘托姆",
+      "aliases": [
+        "ptm",
+        "pantuomu"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "极乐净土",
+      "element": "水冷",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 580
+    },
+    {
+      "name": "莫莉",
+      "aliases": [
+        "moli"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "米西利斯",
+      "element": "风压",
+      "weapon": "步枪",
+      "burst": 2,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 590
+    },
+    {
+      "name": "白鹤",
+      "aliases": [
+        "bh",
+        "baihe"
+      ],
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "米西利斯",
+      "element": "水冷",
+      "weapon": "狙击步枪",
+      "burst": 2,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 620
+    },
+    {
+      "name": "2B",
+      "rarity": "SSR",
+      "class": "防御型",
+      "corporation": "反常",
+      "element": "燃烧",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 810
+    },
+    {
+      "name": "A2",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "反常",
+      "element": "燃烧",
+      "weapon": "发射器",
+      "burst": 3,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 811
+    },
+    {
+      "name": "帕斯卡",
+      "aliases": [
+        "psk",
+        "机器人",
+        "pasika"
+      ],
+      "rarity": "SR",
+      "class": "辅助型",
+      "corporation": "反常",
+      "element": "铁甲",
+      "weapon": "发射器",
+      "burst": 1,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 812
+    },
+    {
+      "name": "伊芙",
+      "aliases": [
+        "yf",
+        "yifu"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "反常",
+      "element": "铁甲",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 850
+    },
+    {
+      "name": "渡鸦",
+      "aliases": [
+        "dy",
+        "duya"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "反常",
+      "element": "铁甲",
+      "weapon": "发射器",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 851
+    },
+    {
+      "name": "百合",
+      "rarity": "SR",
+      "class": "辅助型",
+      "corporation": "反常",
+      "element": "风压",
+      "weapon": "冲锋枪",
+      "burst": 2,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 852
+    },
+    {
+      "name": "千束",
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "反常",
+      "element": "铁甲",
+      "weapon": "冲锋枪",
+      "burst": 3,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 860
+    },
+    {
+      "name": "泷奈",
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "反常",
+      "element": "铁甲",
+      "weapon": "狙击步枪",
+      "burst": 2,
+      "frequency": 4,
+      "visible": true,
+      "playable": true,
+      "order": 861
+    },
+    {
+      "name": "胡桃",
+      "rarity": "SR",
+      "class": "辅助型",
+      "corporation": "反常",
+      "element": "铁甲",
+      "weapon": "步枪",
+      "burst": 1,
+      "frequency": 3,
+      "visible": true,
+      "playable": true,
+      "order": 862
+    },
+    {
+      "name": "QUEEN（真）",
+      "aliases": [
+        "xdz",
+        "新岛真",
+        "xindaozhen"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "反常",
+      "element": "燃烧",
+      "weapon": "霰弹枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 870
+    },
+    {
+      "name": "雪子",
+      "aliases": [
+        "xz",
+        "tcxz",
+        "天城雪子",
+        "tianchengxuezi"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "反常",
+      "element": "燃烧",
+      "weapon": "机枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 871
+    },
+    {
+      "name": "埃癸斯",
+      "aliases": [
+        "aks",
+        "ags"
+      ],
+      "rarity": "SR",
+      "class": "辅助型",
+      "corporation": "反常",
+      "element": "铁甲",
+      "weapon": "冲锋枪",
+      "burst": 2,
+      "frequency": 2,
+      "visible": true,
+      "playable": true,
+      "order": 872
+    },
+    {
+      "name": "婴宁",
+      "aliases": [
+        "yn",
+        "hl",
+        "狐狸",
+        "yingning"
+      ],
+      "rarity": "SSR",
+      "class": "辅助型",
+      "corporation": "米西利斯",
+      "element": "水冷",
+      "weapon": "发射器",
+      "burst": 2,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 8004
+    },
+    {
+      "name": "画皮",
+      "aliases": [
+        "hp",
+        "huapi"
+      ],
+      "rarity": "SSR",
+      "class": "火力型",
+      "corporation": "米西利斯",
+      "element": "水冷",
+      "weapon": "步枪",
+      "burst": 3,
+      "frequency": 5,
+      "visible": true,
+      "playable": true,
+      "order": 8005
+    }
+  ]
+}
