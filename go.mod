@@ -2,9 +2,13 @@ module nikkesem
 
 go 1.22
 
-require github.com/go-ego/gse v0.80.2
+require (
+	github.com/evanw/esbuild v0.28.2
+	github.com/go-ego/gse v0.80.2
+)
 
 require (
 	github.com/vcaesar/cedar v0.20.1 // indirect
 	github.com/vcaesar/tt v0.20.1 // indirect
+	golang.org/x/sys v0.0.0-20220715151400-c0bba94af5f8 // indirect
 )

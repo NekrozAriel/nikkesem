@@ -2,6 +2,8 @@
 
 胜利女神（国服）角色名与玩家俗称解析器，Go 实现。
 
+另有部分功能（搜索模式）已提供浏览器端实现，放在 `js/` 目录下，方便前端网页直接使用，不需要后端；用法见下文「浏览器端 JS」。
+
 核心库位于 `internal/nikke`，对外主要提供三个函数：
 
 ```go
@@ -117,6 +119,40 @@ go build -o nikkesem-cli.exe ./cmd/nikkesem-cli
 
 `hits` 保留逐次命中明细：`names` 与 `rules` 一一对应，`weight` 是该次命中的最高候选权重；`surface` 取原文切片，可直接配合 `start_byte`/`end_byte` 在原文上高亮。
 
+## 浏览器端 JS
+
+`js/` 下把搜索模式搬到了前端。开发时按顺序引入两个源文件：
+
+```html
+<script src="js/nikke-search-data.js"></script>
+<script src="js/nikke-search.js"></script>
+<script>
+  NikkeSearch.search('诺诺饼阿长').chars.forEach(function (c) {
+    console.log(c.name, c.confidence, c.count, c.surfaces.join('、'));
+  });
+</script>
+```
+
+线上用合并压缩后的单文件，接口完全一样：
+
+```html
+<script src="js/nikke-search.min.js"></script>
+```
+
+- `nikke-search-data.js` 是生成物（`go run ./cmd/gen-search-js`），不要手改；改了角色或俗称后重新生成，用 `go run ./cmd/gen-search-js -check` 校验产物是否过期。
+- `nikke-search.min.js` 由 `go run ./cmd/minify-js` 用 esbuild 压缩合并两个源文件得到（去注释与空白、混淆局部标识符，公开名 `NIKKE_SEARCH_DATA` / `NikkeSearch` 与返回对象字段名、字符串原样保留），同样带 `-check`。
+- `nikke-search.js` 无依赖，需要 ES2015+（`Map` / `Array.from` / `String.fromCodePoint`）。
+- 返回结构与 Go 一致：`names`、`chars`（`name` / `confidence` / `score` / `count` / `surfaces`）、`hits`。命中位置同时给码点下标 `start`/`end` 与 UTF-16 下标 `startUTF16`/`endUTF16`（可直接 `text.slice`），`surface` 是原文切片。
+- 与 Go 对拍（第三个参数给 min 产物即可对压缩版做同样的比对）：
+
+  ```bash
+  go run ./cmd/gen-search-js -dump-expect %TEMP%/nikke-expect.json -dump-norm %TEMP%/nikke-norm.json
+  node cmd/gen-search-js/compare.cjs %TEMP%/nikke-expect.json %TEMP%/nikke-norm.json
+  node cmd/gen-search-js/compare.cjs %TEMP%/nikke-expect.json %TEMP%/nikke-norm.json js/nikke-search.min.js
+  ```
+
+  本机没有 node 时可用 `ELECTRON_RUN_AS_NODE=1 "<Qoder CN.exe>"` 代替 `node`。对拍会比对索引、命中、角色聚合与 UTF-16 偏移；归一化只允许「不涉及任何键的码点」的引擎 Unicode 版本差异，出现会影响命中结果的差异即判失败。
+
 ## JSON 结构
 
 ```json
@@ -213,10 +249,13 @@ go run ./cmd/gen-data -root .
 
 ```text
 cmd/gen-data/        规范数据 → 静态 Go 数据
+cmd/gen-search-js/   别名索引 → 浏览器端 JS 数据（含 Go↔JS 对拍脚本）
+cmd/minify-js/       两个 JS 源文件 → 合并压缩的 min.js（esbuild）
 cmd/nikkesem/        命令行入口
 cmd/nikkesem-cli/    交互式测试工具（选模式后循环输入）
 data/                规范角色数据 characters.json
 internal/nikke/      核心库（数据、别名、分词门控、切分消歧）
+js/                  浏览器端搜索模式（数据 + 函数 + 合并压缩产物）
 ```
 
 ## 测试

@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# 生成的 JS 数据文件必须保持 LF，否则 gen-search-js -check 的逐字节比对会因换行不一致失败
+js/*.js text eol=lf

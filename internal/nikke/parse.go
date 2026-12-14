@@ -858,43 +858,10 @@ func mentionConfidence(m *mention) float64 {
 }
 
 func baseConfidence(rule string) float64 {
-	switch rule {
-	case "官方名":
-		return 0.99
-	case "补充俗称":
-		return 0.95
-	case "组合", "组合拆分":
-		return 0.95
-	case "俗称":
-		return 0.93
-	case "超标准":
-		return 0.9
-	case "前缀+全名":
-		return 0.93
-	case "前缀+昵称":
-		return 0.93
-	case "限定+原名":
-		return 0.93
-	case "限定+首字":
-		return 0.93
-	case "限定+昵称":
-		return 0.93
-	case "首二字":
-		return 0.85
-	case "属性+简称":
-		return 0.8
-	case "属性+全名":
-		return 0.8
-	case "变体首字":
-		return 0.7
-	case "俗称首字":
-		return 0.7
-	case "变体简称":
-		return 0.8
-	case "首字":
-		return 0.75
+	if c, ok := ruleConfidenceTable[rule]; ok {
+		return c
 	}
-	return 0.65
+	return defaultRuleConfidence
 }
 
 func certaintyLabel(conf float64) string {
