@@ -15,12 +15,14 @@ func main() {
 	jsonOut := flag.Bool("json", false, "输出 JSON")
 	file := flag.String("file", "", "从 UTF-8 文本文件读取")
 	namesOnly := flag.Bool("names", false, "纯角色名/简称模式，要求完整切分")
+	searchMode := flag.Bool("search", false, "搜索模式：列出输入中所有可能命中的角色，未识别内容直接跳过")
 	verbose := flag.Bool("v", false, "显示警告")
 	flag.Usage = func() {
 		fmt.Fprintln(os.Stderr, "用法：nikkesem [选项] <文本...>")
 		fmt.Fprintln(os.Stderr, "示例：nikkesem 这期用诺诺饼打")
 		fmt.Fprintln(os.Stderr, "      echo 诺饼 | nikkesem -json")
 		fmt.Fprintln(os.Stderr, "      nikkesem -names 诺诺饼丽塔")
+		fmt.Fprintln(os.Stderr, "      nikkesem -search 红莲d")
 		flag.PrintDefaults()
 	}
 	flag.Parse()
@@ -43,6 +45,20 @@ func main() {
 	}
 
 	var res nikke.Result
+	if *searchMode {
+		sr := p.Search(text)
+		if *jsonOut {
+			b, err := json.MarshalIndent(sr, "", "  ")
+			if err != nil {
+				fmt.Fprintln(os.Stderr, "错误：", err)
+				os.Exit(1)
+			}
+			fmt.Println(string(b))
+			return
+		}
+		printSearchHuman(sr)
+		return
+	}
 	if *namesOnly {
 		res, err = p.ParseNames(text)
 		if err != nil {
@@ -107,5 +123,17 @@ func printHuman(res nikke.Result) {
 			alt = "（也可能指：" + strings.Join(m.Alternatives, "、") + "）"
 		}
 		fmt.Printf("[%d,%d) %s → %s%s%s%s\n", m.Start, m.End, m.Surface, name, rule, conf, alt)
+	}
+}
+
+func printSearchHuman(res nikke.SearchResult) {
+	fmt.Println("文本：", res.Text)
+	if len(res.Chars) == 0 {
+		fmt.Println("未识别到角色")
+		return
+	}
+	fmt.Printf("角色（%d）：\n", len(res.Chars))
+	for i, c := range res.Chars {
+		fmt.Printf("%d. %s 置信度 %.0f%% 命中 %d 次：%s\n", i+1, c.Name, c.Confidence*100, c.Count, strings.Join(c.Surfaces, "、"))
 	}
 }

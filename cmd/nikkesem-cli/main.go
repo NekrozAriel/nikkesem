@@ -14,6 +14,7 @@ import (
 const (
 	modeNatural = 1
 	modeNames   = 2
+	modeSearch  = 3
 )
 
 func main() {
@@ -51,6 +52,10 @@ func main() {
 			continue
 		}
 		fmt.Println()
+		if mode == modeSearch {
+			printSearchHuman(p.Search(text))
+			continue
+		}
 		if mode == modeNames {
 			res, err := p.ParseNames(text)
 			if err != nil {
@@ -69,8 +74,9 @@ func chooseMode(in *bufio.Reader) int {
 	fmt.Println("请选择模式：")
 	fmt.Println("  1) 自然语言模式：标注简称位置、官方名、置信度与备选")
 	fmt.Println("  2) 纯名称模式：要求完整切分，不能有未收录字符")
+	fmt.Println("  3) 搜索模式：列出所有可能命中的角色，未识别内容直接跳过")
 	for {
-		fmt.Print("输入 1 或 2 回车（:q 退出）：")
+		fmt.Print("输入 1、2 或 3 回车（:q 退出）：")
 		line, ok := readLine(in)
 		if !ok {
 			fmt.Println()
@@ -81,19 +87,24 @@ func chooseMode(in *bufio.Reader) int {
 			return modeNatural
 		case "2":
 			return modeNames
+		case "3":
+			return modeSearch
 		case ":q", ":quit", "q", "Q":
 			return 0
 		case "":
 			continue
 		default:
-			fmt.Println("无效选择，请输入 1 或 2。")
+			fmt.Println("无效选择，请输入 1、2 或 3。")
 		}
 	}
 }
 
 func modeLabel(mode int) string {
-	if mode == modeNames {
+	switch mode {
+	case modeNames:
 		return "纯名称"
+	case modeSearch:
+		return "搜索"
 	}
 	return "自然语言"
 }
@@ -130,5 +141,17 @@ func printHuman(res nikke.Result) {
 			alt = "（也可能指：" + strings.Join(m.Alternatives, "、") + "）"
 		}
 		fmt.Printf("[%d,%d) %s → %s%s%s%s\n", m.Start, m.End, m.Surface, name, rule, conf, alt)
+	}
+}
+
+func printSearchHuman(res nikke.SearchResult) {
+	fmt.Println("文本：", res.Text)
+	if len(res.Chars) == 0 {
+		fmt.Println("未识别到角色")
+		return
+	}
+	fmt.Printf("角色（%d）：\n", len(res.Chars))
+	for i, c := range res.Chars {
+		fmt.Printf("%d. %s 置信度 %.0f%% 命中 %d 次：%s\n", i+1, c.Name, c.Confidence*100, c.Count, strings.Join(c.Surfaces, "、"))
 	}
 }
